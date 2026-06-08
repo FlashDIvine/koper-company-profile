@@ -1,0 +1,21 @@
+{
+  "name": "KOPER | Kopinya Para Pelajar",
+  "short_name": "KOPER",
+  "description": "KOPER (Kopi Pelajar) menyajikan kopi premium dengan harga terjangkau yang ramah di kantong pelajar dan mahasiswa.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDFBF7",
+  "theme_color": "#4E3629",
+  "icons": [
+    {
+      "src": "/logo/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
